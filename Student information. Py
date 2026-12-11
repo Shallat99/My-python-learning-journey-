@@ -1,1 +1,11 @@
+name = "Your Name"
+matric_no = "Your Matric Number"
+department = "Computer Science"
+course_code = "COS 101"
 
+print("STUDENT INFORMATION")
+print("-------------------")
+print("Name:", name)
+print("Matric Number:", matric_no)
+print("Department:", department)
+print("Course Code:", course_code)
